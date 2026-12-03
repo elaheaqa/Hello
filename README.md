@@ -30,7 +30,7 @@ git push origin main
 
 banking
 fifth
-national
+
 token
 culture
 
