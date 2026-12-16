@@ -32,7 +32,7 @@ git push origin main
 
 clear
 practice
-
+partnership
 choclate
 partisan
 starship
