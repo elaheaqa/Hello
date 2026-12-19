@@ -34,6 +34,6 @@ git push origin main
 practice
 partnership
 choclate
-partisan
+
 starship
 movie
