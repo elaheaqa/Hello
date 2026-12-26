@@ -32,7 +32,7 @@ git push origin main
 
 
 practice
-
+crazy
 
 ranking
 bitcoin
