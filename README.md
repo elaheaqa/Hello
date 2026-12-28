@@ -36,4 +36,4 @@ crazy
 dominance
 ranking
 bitcoin
-
+future
