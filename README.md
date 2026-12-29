@@ -37,3 +37,4 @@ dominance
 ranking
 bitcoin
 future
+stone
