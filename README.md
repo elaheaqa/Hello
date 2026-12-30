@@ -38,3 +38,4 @@ ranking
 bitcoin
 future
 stone
+limitation
