@@ -36,6 +36,6 @@ crazy
 dominance
 ranking
 bitcoin
-future
+
 stone
 limitation
